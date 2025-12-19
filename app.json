@@ -13,7 +13,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#0D1117"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.healthconnect.expo"
@@ -46,7 +48,8 @@
           }
         }
       ],
-      "./plugins/withHealthConnect.js"
+      "./plugins/withHealthConnect.js",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true
@@ -56,10 +59,8 @@
         "origin": false
       },
       "eas": {
-        "projectId": "your-project-id"
+        "projectId": "1db9d653-75bf-4f36-835d-509f1fcd295c"
       }
     }
   }
 }
-
-
